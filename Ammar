@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Huazifa Ammar 🎉</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    text-align:center;
+    background:linear-gradient(45deg,#ff6b6b,#feca57,#48dbfb,#1dd1a1);
+    background-size:400% 400%;
+    animation:bg 10s infinite alternate;
+    color:white;
+}
+
+@keyframes bg{
+    0%{background-position:left;}
+    100%{background-position:right;}
+}
+
+.container{
+    margin-top:100px;
+}
+
+h1{
+    font-size:50px;
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce{
+    0%,100%{transform:translateY(0);}
+    50%{transform:translateY(-20px);}
+}
+
+button{
+    padding:15px 30px;
+    font-size:18px;
+    border:none;
+    border-radius:10px;
+    background:white;
+    color:black;
+    cursor:pointer;
+    margin-top:30px;
+}
+
+button:hover{
+    background:black;
+    color:white;
+}
+
+.message{
+    margin-top:40px;
+    font-size:22px;
+    display:none;
+}
+
+footer{
+    position:fixed;
+    bottom:10px;
+    width:100%;
+    font-size:14px;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>🎂 Happy Birthday Huazifa Ammar 🎂</h1>
+
+<h2>From your friend ❤️</h2>
+
+<p>Son of <b>Sobhia</b> <br> From <b>Chak Jhumra</b></p>
+
+<button onclick="showMessage()">🎁 Click for Surprise</button>
+
+<div class="message" id="msg">
+🎉 Huazifa! May Allah bless you with happiness, success, and a long life.  
+May all your dreams come true and may your year be full of joy! 🎂✨
+</div>
+
+</div>
+
+<footer>
+Made with ❤️ for Huazifa Ammar
+</footer>
+
+<script>
+function showMessage(){
+    document.getElementById("msg").style.display="block";
+    alert("🎉 Surprise! Happy Birthday Huazifa Ammar! 🎉");
+}
+</script>
+
+</body>
+</html>
